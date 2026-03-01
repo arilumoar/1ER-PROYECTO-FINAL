@@ -1,0 +1,558 @@
+@font-face {
+    font-family: Poppins;
+    src: url(./Poppins-Medium.ttf);
+}
+
+@font-face {
+    font-family: Poppins200;
+    src: url(./Poppins-ExtraLight.ttf);
+}
+
+@font-face {
+    font-family: Poppins300;
+    src: url(./Poppins-Light.ttf);
+}
+
+@font-face {
+    font-family: Poppins600;
+    src: url(./Poppins-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: PoppinsBold;
+    src: url(./Poppins-Bold.ttf);
+}
+
+.cabecera {
+    max-width: 1200px;
+    height: 61px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 70px auto 0 auto;
+    background-color: white;
+    font-family: Poppins;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    max-width: 180px;
+    height: 40px;
+}
+
+.cabecera nav {
+    align-items: center;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    margin-top: 5px;
+    gap: 70px;
+}
+
+
+.restaurants {
+    margin-top: 0;
+    color: white;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    background-color: #FC8A06;
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.sesion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    width: 180px;
+    height: 45px;
+    border-radius: 30px;
+}
+
+.layout {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    margin: 60px auto;
+    max-width: 1200px;
+    padding: 0 50px;
+    height: 450px;
+    background-image:url(./Group\ 23.png) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 12px;
+}
+
+.lovin {
+    margin-bottom: 0;
+    color: white;
+    word-spacing: 2px;
+    font-family: Poppins300;
+}
+
+.layout h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-family: Poppins;
+    color: white;
+    font-size: 45px;
+}
+
+.card {
+    display: flex;
+    gap: 20px;
+}
+
+.min-order {
+    font-family: Poppins;
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    flex-direction: row;
+    border: 2px solid white;
+    gap: 15px;
+    padding: 2px 35px;
+    border-radius: 25px;
+}
+
+.min-order img {
+    width: 30px;
+    height: 30px;
+}
+
+.min-order p {
+    color: white;
+    font-size: 12px;
+}
+
+.delivery {
+    font-family: Poppins;
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    flex-direction: row;
+    border: 2px solid white;
+    gap: 15px;
+    padding: 2px 35px;
+    border-radius: 25px;
+}
+
+.delivery img {
+    width: 30px;
+    height: 30px;
+}
+
+.delivery p {
+    color: white;
+    font-size: 12px;
+}
+
+.imagenes {
+    position: absolute;
+    right: 50px;
+    top: 60px;
+}
+
+.hamburguesa {
+    width:520px;
+    height:320px ;
+    border-radius: 15px;
+}
+
+.score {
+    position: absolute;
+    right: 440px;
+    top: 190px;
+    width: 120px;
+}
+
+.open-until {
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    z-index: 10;
+    background-color: #FC8A06;
+    max-width: 300px;
+    height: 60px;
+    margin: -95px auto auto 483px;
+    padding-right: 50px;
+    padding-left: 50px;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    font-family: Poppins;
+    border-bottom-right-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.open-until img {
+    max-width: 30px;
+    max-height: 30px;
+}
+
+.open-until p {
+    color: white;
+}
+
+.cuerpo {
+    max-width: 1680px;
+    display: flex;
+    flex-direction: column;
+}
+
+.search {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-family: Poppins600;
+    gap: 5px;
+    border: 2px solid #03081F;
+    position: absolute;
+    border-radius: 65px;
+    margin-left: 1420px;
+    min-width: 300px;
+    padding-left: 25px;
+}
+
+.search img {
+    width: 28px;
+    height: 28px;
+}
+
+.search p {
+    opacity: 60%;
+    font-size: 18px;
+}
+
+.navegacion {
+    font-family: Poppins;
+}
+
+.navegacion h2 {
+    font-size: 28px;
+    margin-left: 530px;
+    margin-bottom: 35px;
+}
+
+.categorias {
+    display: flex;
+    align-items: center;
+    background-color: #FC8A06;
+    color: white;
+    margin-left: 400px;
+    min-width: 1410px;
+    height: 75px;
+    gap: 32px;
+    padding-left: 90px;
+    font-size: 20px;
+}
+
+.offers {
+    background-color: #03081F;
+    padding: 5px 25px;
+    border-radius: 30px;
+}
+
+.discounts {
+    display: flex;
+    flex-direction: row;
+    margin-top: 90px;
+    margin-left: 450px;
+    gap: 20px;
+}
+
+.discounts img {
+    max-width: 440px;
+}
+
+.combos h2 {
+    font-family: Poppins;
+    font-size: 44px;
+    margin-left: 450px;
+    margin-bottom: 20px;
+    margin-top: 80px;
+}
+
+.combosgrid {
+    display: grid;
+    grid-template-columns:repeat(3 ,1fr);
+    grid-template-rows: repeat(2 ,1fr);
+    gap: 0px;
+    margin-left: 420px;
+}
+
+.combosgrid img {
+    max-width: 475px;
+}
+
+.info-card-container {
+    display: flex;
+    width: 1350px; /* Un poco más ancho para que respire */
+    min-height: 450px; /* Esto le da el tamaño grande que buscas */
+    margin-top: 60px; /* Centra el bloque en la pantalla */
+    margin-left: 450px;
+    background-color: #F9F9F9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.info-main-content {
+    flex: 2;
+    display: flex;
+    padding: 60px; /* Más espacio interno */
+    gap: 60px;    /* Más separación entre Delivery y Contact */
+}
+
+.info-side-content {
+    flex: 1;
+    background-color: #03081F;
+    color: white;
+    padding: 60px 40px; /* Más espacio arriba y abajo */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Alinea el texto al principio */
+}
+
+.info-sub-column {
+    flex: 1;
+}
+
+.info-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.info-header h3 {
+    font-family: PoppinsBold;
+    font-size: 24px; /* Títulos más imponentes */
+    margin: 0;
+}
+
+.info-header img {
+    width: 35px; /* Iconos un poco más grandes */
+    height: 35px;
+}
+
+/* Truco para volver el icono blanco en la columna oscura */
+.white-icon {
+    filter: brightness(0) invert(1);
+}
+
+.schedule-list p {
+    margin: 12px 0; /* Más espacio entre cada día */
+    font-size: 15px; /* Un pelín más grande */
+    display: flex;
+}
+
+.day {
+    font-family: PoppinsBold;
+    min-width: 100px; /* Esto hace que todos los ":" queden alineados */
+    display: inline-block;
+}
+
+.time {
+    font-family: Poppins300;
+    color: #333; /* Gris oscuro para la parte clara */
+}
+
+/* En la parte azul, el texto debe ser blanco */
+.info-side-content .time {
+    color: #ffffff; 
+}
+
+.est-delivery {
+    margin-top: 30px;
+    font-size: 14px;
+    font-family: PoppinsBold;
+}
+
+.contact-text {
+    font-family: Poppins300;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.contact-item h4 {
+    font-family: PoppinsBold;
+    margin: 15px 0 5px 0;
+}
+
+.contact-item p, .contact-item a {
+    font-family: Poppins300;
+    text-decoration: none;
+    color: inherit;
+}
+
+.maps {
+    display: flex;
+    position: relative;
+    margin-top: 60px;
+    margin-left: 450px;
+    width: 1350px;
+    height: 550px;
+    background-image: url(./Rectangle\ 52.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.info-maps {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    margin: 40px 50px 40px 118px;
+    padding: 50px 40px;
+    background-color: #03081FF7;
+    width: 350px;
+    height: 380px;
+    border-radius: 12px;
+}
+
+.maps-title {
+    font-family: PoppinsBold;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 0px;
+}
+
+.orange-maps {
+    font-family: Poppins;
+    font-size: 20px;
+    margin-top: 2px;
+    color: #FC8A06;
+    margin-bottom: 0px;
+}
+
+.mini-title {
+    font-family: PoppinsBold;
+    font-size: 16px;
+    color: white;
+    margin-bottom: 0px;
+}
+
+.p-maps {
+    font-family: Poppins300;
+    margin-top: 20px;
+    color: white;
+}
+
+.ubication {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    margin: 175px 50px 250px 1005px;
+    background-color: white;
+    min-width: 220px;
+    max-height: 45px;
+    border-radius: 12px;
+    padding: 5px 10px 30px 50px;
+}
+
+.ubi-title {
+    font-family: Poppins600;
+    margin-bottom: 0px;
+}
+
+.ubi-rest {
+    font-family: Poppins300;
+    margin-top: 0px;
+}
+
+.item {
+    display: flex;
+    position: absolute;
+    background-color: #03081F;
+    max-width: 70px;
+    max-height: 70px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 160px;
+    margin-right: 40px;
+    margin-bottom: 265px;
+    margin-left: 1220px;
+    border-radius: 60px;
+}
+
+/* El bloque gris que ocupa todo el ancho de la pantalla */
+.customer-reviews-section {
+    position: relative;
+    background-color: #D9D9D9; /* Color gris exacto de Figma */
+    padding: 60px 0 100px 0;   /* Espaciado arriba y abajo */
+    width: 100%;
+    margin-top: 50px;
+    max-width: 1410px;
+    margin-left: 400px;
+}
+
+/* El contenedor que centra el contenido (título + reseñas) */
+.reviews-wrapper {
+    max-width: 1200px;         /* Ajustado a tu cabecera y layout */
+    margin: 0 auto;            /* Centra todo el bloque */
+    padding: 0 20px;
+}
+
+.reviews-title {
+    font-family: PoppinsBold;
+    font-size: 32px;
+    margin-bottom: 40px;
+    text-align: left;          /* Alineado a la izquierda como en Figma */
+}
+
+/* Contenedor Flex para alinear las 3 fotos en fila */
+.items-reviews {
+    display: flex;
+    justify-content: space-between; /* Reparte el espacio entre las 3 */
+    gap: 20px;
+}
+
+/* Ajuste del tamaño de las imágenes para que no se deformen */
+.items-reviews img {
+    width: 31%;                /* Cada una ocupa casi un tercio */
+    height: auto;              /* Mantiene la proporción */
+    max-width: 440px;          /* Evita que crezcan demasiado */
+}
+
+.review-score {
+    position: absolute;
+    bottom: -100px;           /* Valor negativo para que quede a mitad de camino entre el gris y lo blanco */
+    left: 50%;               /* Lo mueve al centro de la pantalla */
+    transform: translateX(-50%); /* Ajuste fino para que el centro de la imagen coincida con el centro del sitio */
+    z-index: 10;             /* Asegura que esté por encima de cualquier otro elemento */
+}
+
+.review-score img {
+    width: 130px;            /* Ajusta según el tamaño de tu asset Rectangle 62 */
+    height: auto;
+    filter: drop-shadow(0px 4px 10px rgba(0,0,0,0.1)); /* Opcional: le da un toque de profundidad */
+}
+
+.similar-rest {
+    min-width: 1200px;
+    margin-top: 150px;
+    margin-left: 350px;
+}
+
+.final{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+
